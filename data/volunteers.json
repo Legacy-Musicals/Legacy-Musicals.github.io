@@ -23,8 +23,16 @@
       {
         "name": "Costumes and Props",
         "what": "Helping to thrift, make and/or buy costumes and props.",
-        "linkLabel": "Amazon Wish List",
-        "url": "https://www.amazon.com/hz/wishlist/ls/3CDDO3TADJGSD?ref_=wl_share"
+        "links": [
+          {
+            "label": "Amazon Wish List",
+            "url": "https://www.amazon.com/hz/wishlist/ls/3CDDO3TADJGSD?ref_=wl_share"
+          },
+          {
+            "label": "Sign up to help",
+            "url": "https://www.signupgenius.com/go/20F0B4FAAA723A5F85-67685535-little#/"
+          }
+        ]
       },
       {
         "name": "Set Design and Construction",

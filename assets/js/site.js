@@ -1467,11 +1467,12 @@ function renderVolunteers(data) {
       const card = el('div', 'committee');
       card.appendChild(el('div', 'title', c.name));
       card.appendChild(el('div', 'note', c.what));
-      if (c.url) {
+      const links = c.links || (c.url ? [{ label: c.linkLabel, url: c.url }] : []);
+      links.forEach(item => {
         const p = el('div', 'committee-link');
-        p.appendChild(link(c.url, (c.linkLabel || 'More') + ' »'));
+        p.appendChild(link(item.url, (item.label || 'More') + ' »'));
         card.appendChild(p);
-      }
+      });
       grid.appendChild(card);
     });
     section.appendChild(grid);
